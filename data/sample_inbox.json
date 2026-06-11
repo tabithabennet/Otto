@@ -1,0 +1,44 @@
+[
+  {
+    "id": "m-001",
+    "from": "Priya Anand <priya@northwindstudio.co>",
+    "subject": "Website enquiry — landing page + booking flow",
+    "received": "2026-06-11T08:12:00",
+    "body": "Hi Tabitha, I was referred by a colleague who loved the Hamptons Polo site. We're a small studio launching in the autumn and need a landing page with a booking flow. Do you take on projects like this, and roughly what would it cost? Would love to find time for a quick call. Best, Priya"
+  },
+  {
+    "id": "m-002",
+    "from": "Tim Dutta <tim@duttacorp.com>",
+    "subject": "Re: Homepage redesign — one more tweak",
+    "received": "2026-06-11T07:48:00",
+    "body": "Tabitha, looking great. One last thing — can we make the hero headline a touch larger on mobile? Otherwise I think we're ready to ship. Also, did the latest invoice go out? Tim"
+  },
+  {
+    "id": "m-003",
+    "from": "Sofia Reyes <sofia@maps-collective.com>",
+    "subject": "Could we grab 30 minutes next week?",
+    "received": "2026-06-10T19:30:00",
+    "body": "Hi Tabitha — would love to pick your brain on a voice-AI idea I'm scoping. Any chance of 30 minutes next week? Flexible on timing. Sofia"
+  },
+  {
+    "id": "m-004",
+    "from": "billing@figma.com",
+    "subject": "Your Figma receipt for June",
+    "received": "2026-06-10T06:00:00",
+    "body": "Thanks for your payment. Your receipt for the June billing period is attached. No action needed."
+  },
+  {
+    "id": "m-005",
+    "from": "The Dutta Corporation <accounts@duttacorp.com>",
+    "subject": "Statement reminder",
+    "received": "2026-06-09T11:15:00",
+    "body": "This is an automated reminder that invoice INV-2026-014 was issued on 21 May 2026. Our records show it remains unpaid."
+  },
+  {
+    "id": "m-006",
+    "from": "Harvard Extension <noreply@extension.harvard.edu>",
+    "subject": "Summer term: reminder of key dates",
+    "received": "2026-06-09T09:00:00",
+    "body": "A reminder of important dates for the summer term. Add/drop closes soon. This is an automated message."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "INV-2026-014",
+    "client": "The Dutta Corporation",
+    "project": "Homepage redesign",
+    "amount": 2400.00,
+    "currency": "GBP",
+    "issued": "2026-05-21",
+    "due_days": 14,
+    "status": "unpaid"
+  },
+  {
+    "id": "INV-2026-015",
+    "client": "Hamptons Polo Club",
+    "project": "Tailgating page copy",
+    "amount": 650.00,
+    "currency": "GBP",
+    "issued": "2026-06-02",
+    "due_days": 14,
+    "status": "unpaid"
+  },
+  {
+    "id": "INV-2026-013",
+    "client": "Hendry Equestrian",
+    "project": "UX audit follow-up",
+    "amount": 1100.00,
+    "currency": "GBP",
+    "issued": "2026-05-04",
+    "due_days": 30,
+    "status": "paid"
+  }
+]

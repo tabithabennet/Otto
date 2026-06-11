@@ -1,0 +1,6 @@
+# Core: only needed when you switch the real model on (ANTHROPIC_API_KEY).
+anthropic>=0.40.0
+
+# Optional — only for the real Gmail/Calendar connector (otto/connectors/gmail.py):
+# google-api-python-client>=2.0.0
+# google-auth-oauthlib>=1.0.0
